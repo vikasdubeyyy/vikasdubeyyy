@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="exploded-dark.svg">
-  <img src="exploded-light.svg" width="100%" alt="An exploded drawing of six projects, each with the question that started it. torrential: What does a torrent client actually do? keel: Can a model edit code I'd still trust? unplugg: What if a phone were boring? mermaid-studio: Can a diagram just be text? pdf-manager: Why upload a PDF just to rotate it? sonarqube-exporter: Fine, but can I have it in Excel?">
+  <img src="exploded-light.svg" width="100%" alt="An exploded drawing of six projects, each with the question that started it. torrential: What's inside, and can I control it? keel: How do I build an agent I can reuse? unplugg: What if a phone were boring? mermaid-studio: Can a diagram just be text? pdf-manager: Why upload a PDF just to rotate it? sonarqube-exporter: Fine, but can I have it in Excel?">
 </picture>
 
 <p align="center">
