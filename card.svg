@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" role="img" aria-label="Vikas Dubey as a torrent: six projects downloading, then seeding">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" role="img" aria-label="Vikas Dubey: six projects shown as qubits">
 <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="32" y1="0" x2="968" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#7ef0d4"/></linearGradient></defs>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
@@ -9,7 +9,7 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .s0{animation:a .5s steps(1) 14}.s1{animation:b .5s steps(1) 14}@keyframes a{0%{opacity:1}50%{opacity:.1}}@keyframes b{0%{opacity:.1}50%{opacity:1}}.pair{fill:none;stroke:#a78bfa;stroke-width:1.5;opacity:.7}.spin{font-size:12px;font-weight:700;text-anchor:middle;transform:translateY(4px)}.up{animation:on 1s steps(1) infinite}.down{animation:off 1s steps(1) infinite}@keyframes on{0%{opacity:1}50%{opacity:0}}@keyframes off{0%{opacity:0}50%{opacity:1}}@media (prefers-reduced-motion:reduce){g[opacity]{display:none}}
 </style>
 <rect width="1000" height="720" rx="12" fill="#0b0c1a" stroke="#2a2d4a"/>
-<text class="h" x="32" y="46">|vikas⟩.torrent</text>
+<text class="h" x="32" y="46">|vikas⟩</text>
 <text class="m" x="968" y="46" text-anchor="end">6 qubits</text>
 <line x1="0" y1="68" x2="1000" y2="68" stroke="#2a2d4a"/>
 <text class="m s0" x="32" y="108" opacity="1">|0⟩</text><text class="m s1" x="32" y="108" opacity="0">|1⟩</text><text class="f" x="68" y="108">torrential</text><text class="m" x="270" y="108">BitTorrent from scratch</text><text class="m" x="968" y="108" text-anchor="end">Java 25</text><rect x="32" y="120" width="936" height="6" rx="3" fill="#1b1d3a"/><rect class="bar" x="32" y="120" width="936" height="6" rx="3" style="animation-delay:0.4s"/>
@@ -130,7 +130,7 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 <rect class="p" x="914.0" y="487" width="15" height="15" rx="2" style="animation-delay:5.26s,0s"/>
 <rect class="p" x="933.6" y="487" width="15" height="15" rx="2" style="animation-delay:5.44s,0s"/>
 <rect class="p" x="953.2" y="487" width="15" height="15" rx="2" style="animation-delay:5.61s,0s"/>
-<text class="m wait" x="32" y="534">entangling  ·  getting to know me</text><text class="done" x="32" y="534">● measured  ·  seeding, happy to share</text>
+<text class="m wait" x="32" y="534">entangling  ·  getting to know me</text><text class="done" x="32" y="534">● measured  ·  happy to share</text>
 
 </g>
 </svg>

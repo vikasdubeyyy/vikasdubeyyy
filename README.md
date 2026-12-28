@@ -1,4 +1,4 @@
-<img src="entangle.svg" width="100%" alt="My projects, downloading as a torrent">
+<img src="card.svg" width="100%" alt="My projects, shown as qubits">
 
 <p align="center">
 <a href="https://github.com/vikasdubeyyy/torrential">torrential</a> ·
