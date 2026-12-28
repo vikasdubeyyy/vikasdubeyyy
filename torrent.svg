@@ -7,7 +7,7 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 </style>
 <rect width="1000" height="560" rx="12" fill="#10141c" stroke="#2b3240"/>
 <text class="h" x="32" y="46">vikas-dubey.torrent</text>
-<text class="m" x="968" y="46" text-anchor="end">Mumbai · 6 files</text>
+<text class="m" x="968" y="46" text-anchor="end">6 files</text>
 <line x1="0" y1="68" x2="1000" y2="68" stroke="#2b3240"/>
 <text class="f" x="32" y="108">torrential</text><text class="m" x="270" y="108">BitTorrent from scratch</text><text class="m" x="968" y="108" text-anchor="end">Java 25</text><rect x="32" y="120" width="936" height="6" rx="3" fill="#222a38"/><rect class="bar" x="32" y="120" width="936" height="6" rx="3" style="animation-delay:0.4s"/>
 <text class="f" x="32" y="164">keel</text><text class="m" x="270" y="164">the model proposes, code decides</text><text class="m" x="968" y="164" text-anchor="end">Python</text><rect x="32" y="176" width="936" height="6" rx="3" fill="#222a38"/><rect class="bar" x="32" y="176" width="936" height="6" rx="3" style="animation-delay:1.3s"/>
