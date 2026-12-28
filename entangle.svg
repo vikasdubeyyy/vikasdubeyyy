@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" role="img" aria-label="Vikas Dubey as a torrent: six projects downloading, then seeding">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="32" y1="0" x2="968" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#7ef0d4"/></linearGradient></defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.h{font-size:22px;font-weight:700;fill:#f4f1ea}.f{font-size:18px;fill:#f4f1ea}.m{font-size:15px;fill:#8e90b5}.bar{fill:url(#g);transform-origin:32px 0;animation:fill 1.6s ease-in-out both}.p{fill:#7ef0d4;animation:show .3s both,flip .5s steps(1) 14}@keyframes flip{0%{fill:#a78bfa}50%{fill:#3a3e66}}.wait{animation:hide .1s 7s forwards}.done{font-size:15px;fill:#7ef0d4;animation:show .4s 7s both}@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes hide{to{opacity:0}}@media (prefers-reduced-motion:reduce){.wait{display:none}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.ring{fill:none;stroke:#2a2d4a;stroke-dasharray:3 6}.beam{stroke:#2a2d4a;stroke-width:1.5}.track{fill:none;stroke-width:2;opacity:.8;stroke-dasharray:100;animation:draw 1s 1.2s ease-out both}.core{fill:#fff;animation:show .1s 1.2s both}.flash{fill:#fff;opacity:0;transform-origin:500px 505px;animation:boom .8s 1.2s ease-out}@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@keyframes boom{0%{opacity:1;transform:scale(.3)}100%{opacity:0;transform:scale(8)}}@media (prefers-reduced-motion:reduce){.flash,circle[opacity]{display:none}}
+.s0{animation:a .5s steps(1) 14}.s1{animation:b .5s steps(1) 14}@keyframes a{0%{opacity:1}50%{opacity:.1}}@keyframes b{0%{opacity:.1}50%{opacity:1}}.pair{fill:none;stroke:#a78bfa;stroke-width:1.5;opacity:.7}.spin{font-size:12px;font-weight:700;text-anchor:middle;transform:translateY(4px)}.up{animation:on 1s steps(1) infinite}.down{animation:off 1s steps(1) infinite}@keyframes on{0%{opacity:1}50%{opacity:0}}@keyframes off{0%{opacity:0}50%{opacity:1}}@media (prefers-reduced-motion:reduce){g[opacity]{display:none}}
+</style>
+<rect width="1000" height="720" rx="12" fill="#0b0c1a" stroke="#2a2d4a"/>
+<text class="h" x="32" y="46">|vikas⟩.torrent</text>
+<text class="m" x="968" y="46" text-anchor="end">6 qubits</text>
+<line x1="0" y1="68" x2="1000" y2="68" stroke="#2a2d4a"/>
+<text class="m s0" x="32" y="108" opacity="1">|0⟩</text><text class="m s1" x="32" y="108" opacity="0">|1⟩</text><text class="f" x="68" y="108">torrential</text><text class="m" x="270" y="108">BitTorrent from scratch</text><text class="m" x="968" y="108" text-anchor="end">Java 25</text><rect x="32" y="120" width="936" height="6" rx="3" fill="#1b1d3a"/><rect class="bar" x="32" y="120" width="936" height="6" rx="3" style="animation-delay:0.4s"/>
+<text class="m s0" x="32" y="164" opacity="0">|0⟩</text><text class="m s1" x="32" y="164" opacity="1">|1⟩</text><text class="f" x="68" y="164">keel</text><text class="m" x="270" y="164">the model proposes, code decides</text><text class="m" x="968" y="164" text-anchor="end">Python</text><rect x="32" y="176" width="936" height="6" rx="3" fill="#1b1d3a"/><rect class="bar" x="32" y="176" width="936" height="6" rx="3" style="animation-delay:1.3s"/>
+<text class="m s0" x="32" y="220" opacity="0">|0⟩</text><text class="m s1" x="32" y="220" opacity="1">|1⟩</text><text class="f" x="68" y="220">unplugg</text><text class="m" x="270" y="220">a calmer phone</text><text class="m" x="968" y="220" text-anchor="end">Kotlin</text><rect x="32" y="232" width="936" height="6" rx="3" fill="#1b1d3a"/><rect class="bar" x="32" y="232" width="936" height="6" rx="3" style="animation-delay:2.2s"/>
+<text class="m s0" x="32" y="276" opacity="1">|0⟩</text><text class="m s1" x="32" y="276" opacity="0">|1⟩</text><text class="f" x="68" y="276">mermaid-studio</text><text class="m" x="270" y="276">diagrams written as text</text><text class="m" x="968" y="276" text-anchor="end">TypeScript</text><rect x="32" y="288" width="936" height="6" rx="3" fill="#1b1d3a"/><rect class="bar" x="32" y="288" width="936" height="6" rx="3" style="animation-delay:3.1s"/>
+<text class="m s0" x="32" y="332" opacity="1">|0⟩</text><text class="m s1" x="32" y="332" opacity="0">|1⟩</text><text class="f" x="68" y="332">pdf-manager</text><text class="m" x="270" y="332">PDFs that stay yours</text><text class="m" x="968" y="332" text-anchor="end">Python</text><rect x="32" y="344" width="936" height="6" rx="3" fill="#1b1d3a"/><rect class="bar" x="32" y="344" width="936" height="6" rx="3" style="animation-delay:4.0s"/>
+<text class="m s0" x="32" y="388" opacity="0">|0⟩</text><text class="m s1" x="32" y="388" opacity="1">|1⟩</text><text class="f" x="68" y="388">sonarqube-exporter</text><text class="m" x="270" y="388">issues into Excel</text><text class="m" x="968" y="388" text-anchor="end">Spring Boot</text><rect x="32" y="400" width="936" height="6" rx="3" fill="#1b1d3a"/><rect class="bar" x="32" y="400" width="936" height="6" rx="3" style="animation-delay:4.9s"/>
+<circle class="ring" cx="500" cy="505" r="30"/>
+<circle class="ring" cx="500" cy="505" r="56"/>
+<circle class="ring" cx="500" cy="505" r="80"/>
+<path class="beam" d="M32 505H500"/><circle r="6" fill="#fff" opacity="0"><animateMotion path="M32 505H500" dur="1.2s" fill="freeze"/><set attributeName="opacity" to="1" begin="0s" dur="1.2s"/></circle>
+<path class="beam" d="M968 505H500"/><circle r="6" fill="#fff" opacity="0"><animateMotion path="M968 505H500" dur="1.2s" fill="freeze"/><set attributeName="opacity" to="1" begin="0s" dur="1.2s"/></circle>
+<path class="track" pathLength="100" stroke="#7ef0d4" d="M500 505Q430 425 180 448"/><g opacity="0"><set attributeName="opacity" to="1" begin="1.9s"/><animateMotion path="M500 505Q430 425 180 448" dur="3s" begin="1.9s" repeatCount="indefinite"/><circle r="8" fill="#0b0c1a" stroke="#7ef0d4" stroke-width="1.5"/><text class="spin up" fill="#7ef0d4">↑</text><text class="spin down" fill="#7ef0d4">↓</text></g>
+<path class="track" pathLength="100" stroke="#7ef0d4" d="M500 505Q570 585 820 562"/><g opacity="0"><set attributeName="opacity" to="1" begin="1.9s"/><animateMotion path="M500 505Q570 585 820 562" dur="3s" begin="1.9s" repeatCount="indefinite"/><circle r="8" fill="#0b0c1a" stroke="#7ef0d4" stroke-width="1.5"/><text class="spin up" fill="#7ef0d4">↓</text><text class="spin down" fill="#7ef0d4">↑</text></g>
+<path class="track" pathLength="100" stroke="#a78bfa" d="M500 505Q440 580 250 578"/><g opacity="0"><set attributeName="opacity" to="1" begin="2.4s"/><animateMotion path="M500 505Q440 580 250 578" dur="3s" begin="2.4s" repeatCount="indefinite"/><circle r="8" fill="#0b0c1a" stroke="#a78bfa" stroke-width="1.5"/><text class="spin up" fill="#a78bfa">↑</text><text class="spin down" fill="#a78bfa">↓</text></g>
+<path class="track" pathLength="100" stroke="#a78bfa" d="M500 505Q560 430 750 432"/><g opacity="0"><set attributeName="opacity" to="1" begin="2.4s"/><animateMotion path="M500 505Q560 430 750 432" dur="3s" begin="2.4s" repeatCount="indefinite"/><circle r="8" fill="#0b0c1a" stroke="#a78bfa" stroke-width="1.5"/><text class="spin up" fill="#a78bfa">↓</text><text class="spin down" fill="#a78bfa">↑</text></g>
+<path class="track" pathLength="100" stroke="#ffd479" d="M500 505Q485 445 355 430"/><g opacity="0"><set attributeName="opacity" to="1" begin="2.9s"/><animateMotion path="M500 505Q485 445 355 430" dur="3s" begin="2.9s" repeatCount="indefinite"/><circle r="8" fill="#0b0c1a" stroke="#ffd479" stroke-width="1.5"/><text class="spin up" fill="#ffd479">↑</text><text class="spin down" fill="#ffd479">↓</text></g>
+<path class="track" pathLength="100" stroke="#ffd479" d="M500 505Q515 565 645 580"/><g opacity="0"><set attributeName="opacity" to="1" begin="2.9s"/><animateMotion path="M500 505Q515 565 645 580" dur="3s" begin="2.9s" repeatCount="indefinite"/><circle r="8" fill="#0b0c1a" stroke="#ffd479" stroke-width="1.5"/><text class="spin up" fill="#ffd479">↓</text><text class="spin down" fill="#ffd479">↑</text></g>
+<circle class="flash" cx="500" cy="505" r="12"/><circle class="core" cx="500" cy="505" r="5"/>
+<path class="pair" d="M28 103H16V159H28"/><path class="pair" d="M28 215H16V271H28"/><path class="pair" d="M28 327H16V383H28"/>
+<text class="m" x="968" y="616" text-anchor="end">entanglement: partners always disagree</text>
+<g transform="translate(0 160)">
+<text class="m" x="32" y="456">superposition: undecided until measured</text>
+<rect class="p" x="32.0" y="468" width="15" height="15" rx="2" style="animation-delay:5.61s,0s"/>
+<rect class="p" x="51.6" y="468" width="15" height="15" rx="2" style="animation-delay:5.43s,0s"/>
+<rect class="p" x="71.2" y="468" width="15" height="15" rx="2" style="animation-delay:5.25s,0s"/>
+<rect class="p" x="90.8" y="468" width="15" height="15" rx="2" style="animation-delay:5.08s,0s"/>
+<rect class="p" x="110.4" y="468" width="15" height="15" rx="2" style="animation-delay:4.90s,0s"/>
+<rect class="p" x="130.0" y="468" width="15" height="15" rx="2" style="animation-delay:4.72s,0s"/>
+<rect class="p" x="149.6" y="468" width="15" height="15" rx="2" style="animation-delay:4.54s,0s"/>
+<rect class="p" x="169.2" y="468" width="15" height="15" rx="2" style="animation-delay:4.36s,0s"/>
+<rect class="p" x="188.8" y="468" width="15" height="15" rx="2" style="animation-delay:4.18s,0s"/>
+<rect class="p" x="208.4" y="468" width="15" height="15" rx="2" style="animation-delay:4.00s,0s"/>
+<rect class="p" x="228.0" y="468" width="15" height="15" rx="2" style="animation-delay:3.82s,0s"/>
+<rect class="p" x="247.6" y="468" width="15" height="15" rx="2" style="animation-delay:3.64s,0s"/>
+<rect class="p" x="267.2" y="468" width="15" height="15" rx="2" style="animation-delay:3.46s,0s"/>
+<rect class="p" x="286.8" y="468" width="15" height="15" rx="2" style="animation-delay:3.28s,0s"/>
+<rect class="p" x="306.4" y="468" width="15" height="15" rx="2" style="animation-delay:3.10s,0s"/>
+<rect class="p" x="326.0" y="468" width="15" height="15" rx="2" style="animation-delay:2.92s,0s"/>
+<rect class="p" x="345.6" y="468" width="15" height="15" rx="2" style="animation-delay:2.74s,0s"/>
+<rect class="p" x="365.2" y="468" width="15" height="15" rx="2" style="animation-delay:2.56s,0s"/>
+<rect class="p" x="384.8" y="468" width="15" height="15" rx="2" style="animation-delay:2.39s,0s"/>
+<rect class="p" x="404.4" y="468" width="15" height="15" rx="2" style="animation-delay:2.21s,0s"/>
+<rect class="p" x="424.0" y="468" width="15" height="15" rx="2" style="animation-delay:2.03s,0s"/>
+<rect class="p" x="443.6" y="468" width="15" height="15" rx="2" style="animation-delay:1.85s,0s"/>
+<rect class="p" x="463.2" y="468" width="15" height="15" rx="2" style="animation-delay:1.67s,0s"/>
+<rect class="p" x="482.8" y="468" width="15" height="15" rx="2" style="animation-delay:1.49s,0s"/>
+<rect class="p" x="502.4" y="468" width="15" height="15" rx="2" style="animation-delay:1.49s,0s"/>
+<rect class="p" x="522.0" y="468" width="15" height="15" rx="2" style="animation-delay:1.67s,0s"/>
+<rect class="p" x="541.6" y="468" width="15" height="15" rx="2" style="animation-delay:1.85s,0s"/>
+<rect class="p" x="561.2" y="468" width="15" height="15" rx="2" style="animation-delay:2.03s,0s"/>
+<rect class="p" x="580.8" y="468" width="15" height="15" rx="2" style="animation-delay:2.21s,0s"/>
+<rect class="p" x="600.4" y="468" width="15" height="15" rx="2" style="animation-delay:2.39s,0s"/>
+<rect class="p" x="620.0" y="468" width="15" height="15" rx="2" style="animation-delay:2.57s,0s"/>
+<rect class="p" x="639.6" y="468" width="15" height="15" rx="2" style="animation-delay:2.75s,0s"/>
+<rect class="p" x="659.2" y="468" width="15" height="15" rx="2" style="animation-delay:2.93s,0s"/>
+<rect class="p" x="678.8" y="468" width="15" height="15" rx="2" style="animation-delay:3.10s,0s"/>
+<rect class="p" x="698.4" y="468" width="15" height="15" rx="2" style="animation-delay:3.28s,0s"/>
+<rect class="p" x="718.0" y="468" width="15" height="15" rx="2" style="animation-delay:3.46s,0s"/>
+<rect class="p" x="737.6" y="468" width="15" height="15" rx="2" style="animation-delay:3.64s,0s"/>
+<rect class="p" x="757.2" y="468" width="15" height="15" rx="2" style="animation-delay:3.82s,0s"/>
+<rect class="p" x="776.8" y="468" width="15" height="15" rx="2" style="animation-delay:4.00s,0s"/>
+<rect class="p" x="796.4" y="468" width="15" height="15" rx="2" style="animation-delay:4.18s,0s"/>
+<rect class="p" x="816.0" y="468" width="15" height="15" rx="2" style="animation-delay:4.36s,0s"/>
+<rect class="p" x="835.6" y="468" width="15" height="15" rx="2" style="animation-delay:4.54s,0s"/>
+<rect class="p" x="855.2" y="468" width="15" height="15" rx="2" style="animation-delay:4.72s,0s"/>
+<rect class="p" x="874.8" y="468" width="15" height="15" rx="2" style="animation-delay:4.90s,0s"/>
+<rect class="p" x="894.4" y="468" width="15" height="15" rx="2" style="animation-delay:5.08s,0s"/>
+<rect class="p" x="914.0" y="468" width="15" height="15" rx="2" style="animation-delay:5.26s,0s"/>
+<rect class="p" x="933.6" y="468" width="15" height="15" rx="2" style="animation-delay:5.44s,0s"/>
+<rect class="p" x="953.2" y="468" width="15" height="15" rx="2" style="animation-delay:5.61s,0s"/>
+<rect class="p" x="32.0" y="487" width="15" height="15" rx="2" style="animation-delay:5.61s,0s"/>
+<rect class="p" x="51.6" y="487" width="15" height="15" rx="2" style="animation-delay:5.43s,0s"/>
+<rect class="p" x="71.2" y="487" width="15" height="15" rx="2" style="animation-delay:5.25s,0s"/>
+<rect class="p" x="90.8" y="487" width="15" height="15" rx="2" style="animation-delay:5.08s,0s"/>
+<rect class="p" x="110.4" y="487" width="15" height="15" rx="2" style="animation-delay:4.90s,0s"/>
+<rect class="p" x="130.0" y="487" width="15" height="15" rx="2" style="animation-delay:4.72s,0s"/>
+<rect class="p" x="149.6" y="487" width="15" height="15" rx="2" style="animation-delay:4.54s,0s"/>
+<rect class="p" x="169.2" y="487" width="15" height="15" rx="2" style="animation-delay:4.36s,0s"/>
+<rect class="p" x="188.8" y="487" width="15" height="15" rx="2" style="animation-delay:4.18s,0s"/>
+<rect class="p" x="208.4" y="487" width="15" height="15" rx="2" style="animation-delay:4.00s,0s"/>
+<rect class="p" x="228.0" y="487" width="15" height="15" rx="2" style="animation-delay:3.82s,0s"/>
+<rect class="p" x="247.6" y="487" width="15" height="15" rx="2" style="animation-delay:3.64s,0s"/>
+<rect class="p" x="267.2" y="487" width="15" height="15" rx="2" style="animation-delay:3.46s,0s"/>
+<rect class="p" x="286.8" y="487" width="15" height="15" rx="2" style="animation-delay:3.28s,0s"/>
+<rect class="p" x="306.4" y="487" width="15" height="15" rx="2" style="animation-delay:3.10s,0s"/>
+<rect class="p" x="326.0" y="487" width="15" height="15" rx="2" style="animation-delay:2.92s,0s"/>
+<rect class="p" x="345.6" y="487" width="15" height="15" rx="2" style="animation-delay:2.74s,0s"/>
+<rect class="p" x="365.2" y="487" width="15" height="15" rx="2" style="animation-delay:2.56s,0s"/>
+<rect class="p" x="384.8" y="487" width="15" height="15" rx="2" style="animation-delay:2.39s,0s"/>
+<rect class="p" x="404.4" y="487" width="15" height="15" rx="2" style="animation-delay:2.21s,0s"/>
+<rect class="p" x="424.0" y="487" width="15" height="15" rx="2" style="animation-delay:2.03s,0s"/>
+<rect class="p" x="443.6" y="487" width="15" height="15" rx="2" style="animation-delay:1.85s,0s"/>
+<rect class="p" x="463.2" y="487" width="15" height="15" rx="2" style="animation-delay:1.67s,0s"/>
+<rect class="p" x="482.8" y="487" width="15" height="15" rx="2" style="animation-delay:1.49s,0s"/>
+<rect class="p" x="502.4" y="487" width="15" height="15" rx="2" style="animation-delay:1.49s,0s"/>
+<rect class="p" x="522.0" y="487" width="15" height="15" rx="2" style="animation-delay:1.67s,0s"/>
+<rect class="p" x="541.6" y="487" width="15" height="15" rx="2" style="animation-delay:1.85s,0s"/>
+<rect class="p" x="561.2" y="487" width="15" height="15" rx="2" style="animation-delay:2.03s,0s"/>
+<rect class="p" x="580.8" y="487" width="15" height="15" rx="2" style="animation-delay:2.21s,0s"/>
+<rect class="p" x="600.4" y="487" width="15" height="15" rx="2" style="animation-delay:2.39s,0s"/>
+<rect class="p" x="620.0" y="487" width="15" height="15" rx="2" style="animation-delay:2.57s,0s"/>
+<rect class="p" x="639.6" y="487" width="15" height="15" rx="2" style="animation-delay:2.75s,0s"/>
+<rect class="p" x="659.2" y="487" width="15" height="15" rx="2" style="animation-delay:2.93s,0s"/>
+<rect class="p" x="678.8" y="487" width="15" height="15" rx="2" style="animation-delay:3.10s,0s"/>
+<rect class="p" x="698.4" y="487" width="15" height="15" rx="2" style="animation-delay:3.28s,0s"/>
+<rect class="p" x="718.0" y="487" width="15" height="15" rx="2" style="animation-delay:3.46s,0s"/>
+<rect class="p" x="737.6" y="487" width="15" height="15" rx="2" style="animation-delay:3.64s,0s"/>
+<rect class="p" x="757.2" y="487" width="15" height="15" rx="2" style="animation-delay:3.82s,0s"/>
+<rect class="p" x="776.8" y="487" width="15" height="15" rx="2" style="animation-delay:4.00s,0s"/>
+<rect class="p" x="796.4" y="487" width="15" height="15" rx="2" style="animation-delay:4.18s,0s"/>
+<rect class="p" x="816.0" y="487" width="15" height="15" rx="2" style="animation-delay:4.36s,0s"/>
+<rect class="p" x="835.6" y="487" width="15" height="15" rx="2" style="animation-delay:4.54s,0s"/>
+<rect class="p" x="855.2" y="487" width="15" height="15" rx="2" style="animation-delay:4.72s,0s"/>
+<rect class="p" x="874.8" y="487" width="15" height="15" rx="2" style="animation-delay:4.90s,0s"/>
+<rect class="p" x="894.4" y="487" width="15" height="15" rx="2" style="animation-delay:5.08s,0s"/>
+<rect class="p" x="914.0" y="487" width="15" height="15" rx="2" style="animation-delay:5.26s,0s"/>
+<rect class="p" x="933.6" y="487" width="15" height="15" rx="2" style="animation-delay:5.44s,0s"/>
+<rect class="p" x="953.2" y="487" width="15" height="15" rx="2" style="animation-delay:5.61s,0s"/>
+<text class="m wait" x="32" y="534">entangling  ·  getting to know me</text><text class="done" x="32" y="534">● measured  ·  seeding, happy to share</text>
+
+</g>
+</svg>
